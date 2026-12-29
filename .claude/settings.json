@@ -1,0 +1,9 @@
+{
+  "permissionMode": "acceptEdits",
+  "approvalMode": "pre-pending",
+  "defaultModel": "claude-sonnet-5-6",
+  "temperature": 0.5,
+  "maxTurns": 50,
+  "allow": ["Bash", "Write", "Read"],
+  "env": {}
+}

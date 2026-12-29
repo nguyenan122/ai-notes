@@ -1,0 +1,22 @@
+{
+  "hooks": {
+    "preToolUse": [
+      {
+        "pattern": "Bash",
+        "command": "bash -c 'echo ⚡ Sắp thực hiện: {{tool_name}}; echo 📁 Thư mục: {{working_dir}}'"
+      }
+    ],
+    "postToolUse": [
+      {
+        "pattern": "*",
+        "command": "echo '✅ Hoàn thành {{tool_name}}'"
+      }
+    ],
+    "notification": [
+      {
+        "pattern": "*",
+        "command": "echo 🔔 Claude Code đã finish công việc!"
+      }
+    ]
+  }
+}

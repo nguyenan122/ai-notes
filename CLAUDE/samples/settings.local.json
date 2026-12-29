@@ -1,0 +1,7 @@
+{
+  "ANTHROPIC_API_KEY": "sk-ant-your-api-key-here",
+  "DEFAULT_MODEL": "claude-opus-5-6",
+  "CUSTOM_COMMANDS": {
+    "todolist": "bash -c 'echo \"📝 Cập nhật TODO list\"'"
+  }
+}

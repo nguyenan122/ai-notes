@@ -1,0 +1,11 @@
+{
+  "name": "code-review",
+  "description": "Thực hiện code review toàn diện theo tiêu chuẩn dự án",
+  "level": "medium",
+  "max_findings": 10,
+  "rules": [
+    "Check null pointer exceptions",
+    "Ensure input validation",
+    "Verify no hardcoded credentials"
+  ]
+}

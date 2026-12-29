@@ -1,0 +1,11 @@
+{
+  "keymap": {
+    "ctrl+t": "toggle-terminal",
+    "ctrl+shift+p": "open-command-palette",
+    "alt+left": "go-back",
+    "alt+right": "go-forward",
+    "f5": "refresh-view",
+    "ctrl+shift+e": "explorer-selected",
+    "ctrl+shift+m": "minimap-toggle"
+  }
+}

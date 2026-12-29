@@ -1,0 +1,30 @@
+{
+  "compounds": [
+    {
+      "name": "dev-server",
+      "configurations": ["next-dev", "api-server"]
+    }
+  ],
+  "configurations": {
+    "next-dev": {
+      "type": "node",
+      "request": "launch",
+      "runtimeArgs": ["--inspect"],
+      "cwd": "${workspaceFolder}",
+      "runtimeExecutable": "node",
+      "args": ["--import-map", "${workspaceFolder}/import-map.json"],
+      "skipFiles": ["<node_internals/**"],
+      "name": "Next.js Development Server"
+    },
+    "api-server": {
+      "type": "node",
+      "request": "launch",
+      "runtimeArgs": ["--inspect"],
+      "cwd": "${workspaceFolder}/api",
+      "runtimeExecutable": "node",
+      "args": ["src/index.js"],
+      "skipFiles": ["<node_internals/**"],
+      "name": "API Server"
+    }
+  }
+}

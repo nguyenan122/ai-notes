@@ -1,0 +1,5 @@
+{
+  "name": "simplify",
+  "description": "Đơn giản hóa code, loại bỏ code trùng lặp và over-engineering",
+  "focus": ["readability", "performance", "maintainability"]
+}
