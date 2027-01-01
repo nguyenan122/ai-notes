@@ -1,0 +1,8 @@
+{
+  "name": "vercel",
+  "version": "1.0.0",
+  "description": "Custom Vercel deployment and preview workflow plugin",
+  "commands": [
+    "./commands/deploy-preview.md"
+  ]
+}

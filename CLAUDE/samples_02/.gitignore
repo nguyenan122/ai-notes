@@ -1,0 +1,8 @@
+##### Claude Code personal overrides
+#CLAUDE.local.md
+#.claude/settings.local.json
+#*.local.*
+
+##### Environment & Secrets
+#.env
+#.env.local

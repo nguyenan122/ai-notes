@@ -1,0 +1,4 @@
+#!/bin/bash
+BRANCH=$(git branch --show-current 2>/dev/null || echo "no-git")
+DIR=$(basename "$PWD")
+echo "[$DIR] 🌿 $BRANCH"
